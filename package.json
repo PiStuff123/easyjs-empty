@@ -1,0 +1,34 @@
+{
+  "name": "easyjs-empty",
+  "version": "0.1.1",
+  "description": "An empty core of @cooljs123/easyjs for plugins (e.g., easyjs-maths, easyjs-time, easyjs-random).",
+  "keywords": [
+    "easyjs",
+    "plugin",
+    "plugins",
+    "plugin-system",
+    "extensible",
+    "modular",
+    "core",
+    "minimal",
+    "lightweight",
+    "utility",
+    "javascript",
+    "helpers",
+    "toolkit",
+    "no-deps",
+    "zero-deps",
+    "vanilla",
+    "esm",
+    "cjs",
+    "starter",
+    "micro"
+  ],
+  "license": "ISC",
+  "author": "Thomas Boerdam",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
